@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutaManga Haven - Premium Futanari Content</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/manga-card.js"></script>
+</head>
+<body class="bg-gray-900 text-gray-100 min-h-screen">
+    <custom-navbar></custom-navbar>
+
+    <main class="container mx-auto px-4 py-8">
+        <section class="mb-12">
+            <div class="flex items-center justify-between mb-6">
+                <h1 class="text-3xl font-bold">Premium Futanari Manga Collection</h1>
+                <div class="flex space-x-2">
+                    <button class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-lg flex items-center">
+                        <i data-feather="filter" class="mr-2"></i> Filter
+                    </button>
+                    <button class="bg-pink-600 hover:bg-pink-700 px-4 py-2 rounded-lg flex items-center">
+                        <i data-feather="search" class="mr-2"></i> Search
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6">
+                <manga-card 
+                    title="Futanari Paradise" 
+                    author="Horny Sensei" 
+                    rating="4.8" 
+                    pages="45"
+                    image="http://static.photos/pink/640x360/1"
+                ></manga-card>
+                <manga-card 
+                    title="Double Trouble" 
+                    author="Lewd Artist" 
+                    rating="4.5" 
+                    pages="32"
+                    image="http://static.photos/pink/640x360/2"
+                ></manga-card>
+                <manga-card 
+                    title="She's Got More" 
+                    author="Naughty Studio" 
+                    rating="4.9" 
+                    pages="56"
+                    image="http://static.photos/pink/640x360/3"
+                ></manga-card>
+                <manga-card 
+                    title="The Best of Both" 
+                    author="Ecchi Masters" 
+                    rating="4.7" 
+                    pages="41"
+                    image="http://static.photos/pink/640x360/4"
+                ></manga-card>
+                <manga-card 
+                    title="Futa Fantasy" 
+                    author="Hentai Pro" 
+                    rating="4.6" 
+                    pages="38"
+                    image="http://static.photos/pink/640x360/5"
+                ></manga-card>
+            </div>
+        </section>
+
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-4">Popular Tags</h2>
+            <div class="flex flex-wrap gap-2">
+                <span class="bg-pink-800 text-pink-100 px-3 py-1 rounded-full text-sm">Futanari</span>
+                <span class="bg-purple-800 text-purple-100 px-3 py-1 rounded-full text-sm">Harem</span>
+                <span class="bg-red-800 text-red-100 px-3 py-1 rounded-full text-sm">BDSM</span>
+                <span class="bg-blue-800 text-blue-100 px-3 py-1 rounded-full text-sm">School Life</span>
+                <span class="bg-green-800 text-green-100 px-3 py-1 rounded-full text-sm">Fantasy</span>
+                <span class="bg-yellow-800 text-yellow-100 px-3 py-1 rounded-full text-sm">Milf</span>
+                <span class="bg-indigo-800 text-indigo-100 px-3 py-1 rounded-full text-sm">Office Lady</span>
+                <span class="bg-teal-800 text-teal-100 px-3 py-1 rounded-full text-sm">Monster Girl</span>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
